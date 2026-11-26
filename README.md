@@ -89,10 +89,12 @@ To set up and run this project locally, follow these steps:
 
     ```sh
     mvn install
+    * use "brew maven install"
     ```
 
 3. **Run the application**:
     ```sh
+    mvn install -pl View -am
     mvn javafx:run -pl View
     ```
 

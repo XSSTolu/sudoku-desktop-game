@@ -5,7 +5,7 @@ import java.util.ResourceBundle;
 
 public enum LanguageEnum {
     ENGLISH("English"),
-    POLISH("Polski");
+    POLISH("Polski Tolulope Fadiora");
 
     private final String displayName;
     private static LanguageEnum selectedLanguage = null;
